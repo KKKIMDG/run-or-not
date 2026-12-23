@@ -4,6 +4,12 @@ RunBoo는 다른 러너가 공유한 코스를 따라 달리고, 지난번의 �
 
 달리기 전에는 지도에서 가까운 코스를 찾아 저장하고, 달리는 동안에는 이전 기록과 현재 페이스를 비교할 수 있습니다. 러닝을 마치면 주간·월간 통계와 AI 리포트로 내 기록의 변화를 살펴볼 수 있습니다.
 
+## 앱 화면
+
+| 코스 추천 | 고스트 러닝 | 러닝 결과 | 월간 통계와 AI 분석 |
+| :---: | :---: | :---: | :---: |
+| ![공유 코스 목록](web/public/phone12.png) | ![고스트 모드 코스 선택](web/public/phone3.png) | ![러닝 경로와 거리, 페이스](web/public/phone11.png) | ![월간 통계와 AI 분석 시작 화면](web/public/phone6.png) |
+
 ## 주요 기능
 
 | 기능 | 설명 |
@@ -22,6 +28,10 @@ RunBoo는 다른 러너가 공유한 코스를 따라 달리고, 지난번의 �
 | [백엔드](backend/) | Java 21, Spring Boot 3.3.6, Spring Data JPA |
 | 데이터 | PostgreSQL, Redis GEO |
 | [배포](.github/workflows/deploy-backend.yml) | GitHub Actions, Docker, AWS EC2, Nginx |
+
+## 시스템 아키텍처
+
+![RunBoo 앱에서 Nginx를 거쳐 Spring Boot로 전달되는 요청과 GitHub Actions를 통한 EC2 배포 흐름](docs/runboo-architecture.svg)
 
 ## 개발팀
 

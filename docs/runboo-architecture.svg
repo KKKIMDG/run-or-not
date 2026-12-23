@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 568" width="1080" height="568" role="img" aria-labelledby="title">
+  <title id="title">RunBoo 서버 통신과 백엔드 배포 구성</title>
+  <defs>
+    <marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0L7 3.5L0 7Z" fill="#526685"/></marker>
+    <style>
+      text{font:16px "Apple SD Gothic Neo","Malgun Gothic",sans-serif;fill:#45566e;text-anchor:middle}
+      .name{font-size:20px;font-weight:700;fill:#182c49}
+      .zone{font-weight:700;fill:#394d9b;text-anchor:start}
+      .box{fill:white;stroke:#99abc2;stroke-width:1.5}
+      .edge{fill:none;stroke:#526685;stroke-width:2;marker-end:url(#arrow)}
+    </style>
+  </defs>
+  <rect width="1080" height="568" fill="white"/>
+  <text class="name" x="24" y="36" style="text-anchor:start">서버 통신</text>
+  <rect x="226" y="56" width="548" height="317" rx="10" fill="#f6f8ff" stroke="#8494ce"/>
+  <text class="zone" x="246" y="85">AWS EC2</text>
+  <rect x="456" y="96" width="291" height="255" rx="8" fill="#edf1ff" stroke="#97a8ce" stroke-dasharray="6 4"/>
+  <text class="zone" x="477" y="124">Docker Compose</text>
+  <rect class="box" x="24" y="149" width="146" height="80" rx="6"/>
+  <text class="name" x="97" y="182">RunBoo</text><text x="97" y="208">React Native</text>
+  <rect class="box" x="250" y="149" width="135" height="80" rx="6"/>
+  <text class="name" x="317" y="182">Nginx</text><text x="317" y="208">Reverse Proxy</text>
+  <path class="edge" d="M170 189H249"/><text x="210" y="177">HTTP</text>
+  <path class="edge" d="M385 189H491"/><text x="438" y="177">:8080</text>
+  <rect x="492" y="149" width="218" height="80" rx="6" fill="#3d4e99"/>
+  <text class="name" x="601" y="182" style="fill:white">Spring Boot</text><text x="601" y="208" style="fill:white">Java 21 · REST API</text>
+  <rect class="box" x="492" y="271" width="218" height="64" rx="6"/>
+  <text class="name" x="601" y="298">Redis 7</text><text x="601" y="321">GEO 위치 · 하트비트</text>
+  <path class="edge" d="M601 229V270"/>
+  <text x="635" y="256">:6379</text>
+  <rect class="box" x="850" y="56" width="206" height="80" rx="6"/>
+  <text class="name" x="953" y="89">Supabase</text><text x="953" y="115">PostgreSQL</text>
+  <rect class="box" x="850" y="149" width="206" height="80" rx="6"/>
+  <text class="name" x="953" y="182">AI API</text><text x="953" y="208">월간 러닝 분석</text>
+  <rect class="box" x="850" y="242" width="206" height="80" rx="6"/>
+  <text class="name" x="953" y="275">Firebase FCM</text><text x="953" y="301">푸시 알림</text>
+  <path class="edge" d="M710 189H849"/>
+  <path class="edge" d="M710 168H800V96H849"/>
+  <path class="edge" d="M710 210H800V282H849"/>
+  <path stroke="#cbd5e1" d="M24 395H1056"/>
+  <text class="name" x="24" y="430" style="text-anchor:start">백엔드 배포</text>
+  <rect class="box" x="24" y="450" width="146" height="80" rx="6"/>
+  <text class="name" x="97" y="483">GitHub</text><text x="97" y="509">main</text>
+  <path class="edge" d="M170 490H257"/><text x="213" y="478">push</text>
+  <rect class="box" x="258" y="450" width="181" height="80" rx="6"/>
+  <text class="name" x="348" y="483">GitHub Actions</text><text x="348" y="509">Docker 이미지 빌드</text>
+  <path class="edge" d="M439 490H559"/><text x="499" y="478">이미지 push</text>
+  <rect class="box" x="560" y="450" width="170" height="80" rx="6"/>
+  <text class="name" x="645" y="483">GHCR</text><text x="645" y="509">이미지 저장소</text>
+  <path class="edge" d="M730 490H849"/><text x="790" y="478">이미지 pull</text>
+  <rect class="box" x="850" y="450" width="206" height="80" rx="6"/>
+  <text class="name" x="953" y="483">AWS EC2</text><text x="953" y="509">Docker Compose</text>
+  <text x="540" y="557">GitHub Actions가 SSH로 EC2에 접속해 백엔드 이미지를 내려받고 컨테이너를 갱신합니다.</text>
+</svg>
